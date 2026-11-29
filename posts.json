@@ -73,5 +73,20 @@
    "xbox": 0
   },
   "dec": 9
+ },
+ {
+  "date": "2026-11-29",
+  "time": "05:15",
+  "title": "textures",
+  "body": "figured out the streaming pak layout. vice beach downtown textures load. it looks like the trailers. nobody in the channel slept.",
+  "s": {
+   "boot": 90,
+   "story": 0,
+   "world": 25,
+   "audio": 20,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 11
  }
 ]

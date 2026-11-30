@@ -88,5 +88,20 @@
    "xbox": 0
   },
   "dec": 11
+ },
+ {
+  "date": "2026-11-30",
+  "time": "02:21",
+  "title": "radio",
+  "body": "car radio works. every station, every DJ, every ad break. audio drifts about 80ms after 10 minutes, known.",
+  "s": {
+   "boot": 90,
+   "story": 0,
+   "world": 28,
+   "audio": 45,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 12
  }
 ]

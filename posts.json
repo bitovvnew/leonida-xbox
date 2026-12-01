@@ -103,5 +103,20 @@
    "xbox": 0
   },
   "dec": 12
+ },
+ {
+  "date": "2026-12-01",
+  "time": "04:44",
+  "title": "first drive",
+  "body": "stole a car, drove it across the causeway. physics are fine at 30. at 60 the car floats like it's on the moon.",
+  "s": {
+   "boot": 92,
+   "story": 0,
+   "world": 34,
+   "audio": 48,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 14
  }
 ]

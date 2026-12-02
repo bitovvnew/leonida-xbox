@@ -118,5 +118,20 @@
    "xbox": 0
   },
   "dec": 14
+ },
+ {
+  "date": "2026-12-02",
+  "time": "03:09",
+  "title": "unlocked framerate",
+  "body": "physics step was tied to frame time. patched hyperion to run sim at a fixed 30 and interpolate. rtx 4070 does ~38 at 1440p high. it's a debug build, it was never going to fly.",
+  "s": {
+   "boot": 95,
+   "story": 0,
+   "world": 40,
+   "audio": 50,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 16
  }
 ]

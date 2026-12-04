@@ -133,5 +133,35 @@
    "xbox": 0
   },
   "dec": 16
+ },
+ {
+  "date": "2026-12-03",
+  "time": "01:37",
+  "title": "people",
+  "body": "pedestrians spawn. their pathing is broken so half of downtown walks into the ocean. it's beautiful, honestly.",
+  "s": {
+   "boot": 95,
+   "story": 0,
+   "world": 46,
+   "audio": 52,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 18
+ },
+ {
+  "date": "2026-12-04",
+  "time": "04:56",
+  "title": "the bar runs",
+  "body": "got the boardwalk bar interior running. interior streaming, npc barks, the jukebox. you can sit down and order. first fully working interior.",
+  "s": {
+   "boot": 96,
+   "story": 2,
+   "world": 53,
+   "audio": 60,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 20
  }
 ]

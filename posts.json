@@ -163,5 +163,20 @@
    "xbox": 0
   },
   "dec": 20
+ },
+ {
+  "date": "2026-12-05",
+  "time": "03:30",
+  "title": "first story mission",
+  "body": "first story mission runs start to finish. one softlock at the very end, skipped it with a save edit. we watched the whole thing on stream in the private channel.",
+  "s": {
+   "boot": 97,
+   "story": 10,
+   "world": 56,
+   "audio": 62,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 23
  }
 ]

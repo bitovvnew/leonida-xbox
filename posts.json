@@ -178,5 +178,20 @@
    "xbox": 0
   },
   "dec": 23
+ },
+ {
+  "date": "2026-12-06",
+  "time": "02:12",
+  "title": "cutscenes",
+  "body": "cutscene video decoder implemented. lip sync drifts by a few frames, fix pending.",
+  "s": {
+   "boot": 97,
+   "story": 14,
+   "world": 58,
+   "audio": 70,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 25
  }
 ]

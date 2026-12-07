@@ -193,5 +193,20 @@
    "xbox": 0
   },
   "dec": 25
+ },
+ {
+  "date": "2026-12-07",
+  "time": "05:02",
+  "title": "saves",
+  "body": "saving and loading work. save bridge can read console saves too, but only from the first chapter so far.",
+  "s": {
+   "boot": 98,
+   "story": 18,
+   "world": 61,
+   "audio": 72,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 27
  }
 ]

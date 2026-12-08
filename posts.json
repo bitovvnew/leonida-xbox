@@ -208,5 +208,20 @@
    "xbox": 0
   },
   "dec": 27
+ },
+ {
+  "date": "2026-12-08",
+  "time": "03:48",
+  "title": "amd",
+  "body": "water on rdna2/3 no longer flickers. rx 7800 xt does ~35 at 1440p. people with radeons can stop yelling now.",
+  "s": {
+   "boot": 98,
+   "story": 20,
+   "world": 66,
+   "audio": 72,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 30
  }
 ]

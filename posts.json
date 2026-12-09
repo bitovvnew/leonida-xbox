@@ -223,5 +223,20 @@
    "xbox": 0
   },
   "dec": 30
+ },
+ {
+  "date": "2026-12-09",
+  "time": "02:31",
+  "title": "chapter one done",
+  "body": "chapter one is fully playable. 3 crashes in about 4 hours of play, all in the same tunnel.",
+  "s": {
+   "boot": 99,
+   "story": 25,
+   "world": 70,
+   "audio": 75,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 32
  }
 ]

@@ -238,5 +238,20 @@
    "xbox": 0
   },
   "dec": 32
+ },
+ {
+  "date": "2026-12-10",
+  "time": "04:10",
+  "title": "police",
+  "body": "wanted system works. 3 stars spawns a helicopter and the helicopter crashes the game. 100% repro.",
+  "s": {
+   "boot": 99,
+   "story": 30,
+   "world": 74,
+   "audio": 78,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 34
  }
 ]

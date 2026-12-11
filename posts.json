@@ -253,5 +253,20 @@
    "xbox": 0
   },
   "dec": 34
+ },
+ {
+  "date": "2026-12-11",
+  "time": "01:55",
+  "title": "helicopters fixed",
+  "body": "helicopter crash was a rotor shader. fixed. tried frame gen again, artifacts everywhere, staying off for the drop.",
+  "s": {
+   "boot": 100,
+   "story": 38,
+   "world": 78,
+   "audio": 80,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 36
  }
 ]

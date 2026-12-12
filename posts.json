@@ -268,5 +268,20 @@
    "xbox": 0
   },
   "dec": 36
+ },
+ {
+  "date": "2026-12-12",
+  "time": "03:27",
+  "title": "chapter two",
+  "body": "chapter two playable. tunnel crash is fixed. the keys look unreal at night with rain.",
+  "s": {
+   "boot": 100,
+   "story": 50,
+   "world": 82,
+   "audio": 84,
+   "online": 0,
+   "xbox": 0
+  },
+  "dec": 39
  }
 ]

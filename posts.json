@@ -283,5 +283,20 @@
    "xbox": 0
   },
   "dec": 39
+ },
+ {
+  "date": "2026-12-13",
+  "time": "04:39",
+  "title": "steam deck",
+  "body": "it boots on a steam deck. 800p low, ~14. it's a slideshow. but it boots.",
+  "s": {
+   "boot": 100,
+   "story": 55,
+   "world": 85,
+   "audio": 86,
+   "online": 5,
+   "xbox": 0
+  },
+  "dec": 41
  }
 ]

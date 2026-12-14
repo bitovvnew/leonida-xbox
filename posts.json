@@ -298,5 +298,20 @@
    "xbox": 0
   },
   "dec": 41
+ },
+ {
+  "date": "2026-12-14",
+  "time": "02:03",
+  "title": "takedown",
+  "body": "mirror #2 got hit with a takedown tonight. mirror #3 is still up. we're not stopping 8 days before the drop.",
+  "s": {
+   "boot": 100,
+   "story": 60,
+   "world": 87,
+   "audio": 88,
+   "online": 10,
+   "xbox": 0
+  },
+  "dec": 43
  }
 ]

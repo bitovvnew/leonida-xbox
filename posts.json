@@ -313,5 +313,20 @@
    "xbox": 0
   },
   "dec": 43
+ },
+ {
+  "date": "2026-12-15",
+  "time": "05:21",
+  "title": "online",
+  "body": "4 players in one peer-to-peer lobby, free roam, no servers. desync after ~15 minutes.",
+  "s": {
+   "boot": 100,
+   "story": 64,
+   "world": 90,
+   "audio": 90,
+   "online": 30,
+   "xbox": 0
+  },
+  "dec": 46
  }
 ]

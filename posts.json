@@ -328,5 +328,20 @@
    "xbox": 0
   },
   "dec": 46
+ },
+ {
+  "date": "2026-12-16",
+  "time": "03:14",
+  "title": "chapter three",
+  "body": "chapter three playable. we're past what anyone has seen outside a console now.",
+  "s": {
+   "boot": 100,
+   "story": 75,
+   "world": 93,
+   "audio": 92,
+   "online": 38,
+   "xbox": 8
+  },
+  "dec": 49
  }
 ]

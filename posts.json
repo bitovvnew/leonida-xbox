@@ -343,5 +343,20 @@
    "xbox": 8
   },
   "dec": 49
+ },
+ {
+  "date": "2026-12-17",
+  "time": "02:50",
+  "title": "xbox branch",
+  "body": "found the key schedule for quick_resume_proto.bin in a debug symbol. decryption is running on 6 machines. we have no idea what's inside.",
+  "s": {
+   "boot": 100,
+   "story": 80,
+   "world": 95,
+   "audio": 93,
+   "online": 44,
+   "xbox": 25
+  },
+  "dec": 63
  }
 ]

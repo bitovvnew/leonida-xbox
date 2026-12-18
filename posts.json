@@ -358,5 +358,20 @@
    "xbox": 25
   },
   "dec": 63
+ },
+ {
+  "date": "2026-12-18",
+  "time": "04:27",
+  "title": "credits",
+  "body": "chapter four done. credits rolled tonight on a pc for the first time. 14 crashes total across the whole story.",
+  "s": {
+   "boot": 100,
+   "story": 100,
+   "world": 96,
+   "audio": 94,
+   "online": 52,
+   "xbox": 40
+  },
+  "dec": 76
  }
 ]

@@ -373,5 +373,20 @@
    "xbox": 40
   },
   "dec": 76
+ },
+ {
+  "date": "2026-12-19",
+  "time": "01:49",
+  "title": "32 players",
+  "body": "32-player p2p lobby held for an hour. a few cars rubber-banding, nothing serious.",
+  "s": {
+   "boot": 100,
+   "story": 100,
+   "world": 97,
+   "audio": 94,
+   "online": 71,
+   "xbox": 52
+  },
+  "dec": 88
  }
 ]
